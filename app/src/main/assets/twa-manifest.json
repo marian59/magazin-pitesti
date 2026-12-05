@@ -1,0 +1,9 @@
+{
+    "name": "Magazin Pitesti",
+    "short_name": "Magazin Pitesti",
+    "description": "Magazin online din Pitesti-Cumparaturi rapide",
+    "start_url": "https://magazinpitesti.online/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
