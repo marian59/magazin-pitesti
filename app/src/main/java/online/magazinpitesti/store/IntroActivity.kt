@@ -139,6 +139,13 @@ class IntroActivity : AppCompatActivity() {
             prefs.edit { putBoolean(KEY_STARTED, true) }  // Save preference
             startMain()  // Launch the website
         }
+        // Pagini noi - dupa randul 141, dupa inchiderea lui Get Started
+binding.fashionButton.setOnClickListener {
+    startMainWithUrl("https://magazinpitesti.online/categorie/fashion")
+}
+binding.sanatateButton.setOnClickListener {
+    startMainWithUrl("https://magazinpitesti.online/categorie/sanatate")
+}
 
         // ─── Step 7: Initialize In-App Update Checker ───────────────────
         // This checks with Google Play if there's a newer version of the app.
@@ -161,4 +168,7 @@ class IntroActivity : AppCompatActivity() {
         // .toUri() converts the String URL to a Uri object required by TwaLauncher
         TwaLauncher(this).launch(manifest.startUrl.toUri())
     }
+}
+private fun startMainWithUrl(url: String) {
+    TwaLauncher(this).launch(url.toUri())
 }
