@@ -1,19 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- 
-     =====================================================================
-     activity_intro.xml
-     =====================================================================
-     PURPOSE:
-       Layout file for IntroActivity. This creates the onboarding screen
-       which proves active user engagement to the Android system before
-       the Web App opens.
-     
-     TO CUSTOMIZE:
-       - DO NOT change text strings directly here. Change them in `res/values/strings.xml`.
-       - Change the logo by replacing `ic_launcher` images in `mipmap` folders.
-       - Adjust colors by modifying `res/values/colors.xml`.
-     =====================================================================
--->
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:background="@color/white"
     android:visibility="gone"
@@ -21,7 +6,6 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
-    <!-- 📜 Scrollable content (in case device screen is small) -->
     <ScrollView
         android:id="@+id/scrollable_content"
         android:layout_width="match_parent"
@@ -35,7 +19,6 @@
             android:orientation="vertical"
             android:padding="16dp">
 
-            <!-- 🏷️ Logo image positioned at the top left -->
             <ImageView
                 android:id="@+id/logo"
                 android:layout_width="150dp"
@@ -45,7 +28,6 @@
                 android:contentDescription="@string/app_name"
                 android:src="@drawable/app_logo_onboarding" />
 
-            <!-- 📝 Title text below the logo (dynamically populated by ManifestReader) -->
             <TextView
                 android:id="@+id/item_title"
                 android:layout_width="wrap_content"
@@ -58,7 +40,6 @@
                 android:textColor="@color/black"
                 android:textStyle="bold" />
 
-            <!-- ✏️ Subtitle text below the title (dynamically populated by ManifestReader) -->
             <TextView
                 android:id="@+id/subtitle"
                 android:layout_width="wrap_content"
@@ -74,7 +55,39 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- ⚓ Horizontal bottom layout pinned to the bottom of the screen -->
+    <LinearLayout
+        android:id="@+id/category_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/bottom_layout"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/fashion_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Fashion" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sanatate_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Sănătate &amp; Farmacie" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/telefoane_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Telefoane" />
+    </LinearLayout>
+
     <LinearLayout
         android:id="@+id/bottom_layout"
         android:layout_width="match_parent"
@@ -87,7 +100,6 @@
         android:paddingStart="16dp"
         android:paddingEnd="16dp">
 
-        <!-- ➖ Left Divider Line -->
         <View
             android:id="@+id/left_line"
             android:layout_width="0dp"
@@ -95,7 +107,6 @@
             android:layout_weight="1"
             android:background="@android:color/darker_gray" />
 
-        <!-- 🟢 Get Started Button (launches the TWA website) -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/get_started_button"
             android:layout_width="wrap_content"
@@ -106,33 +117,7 @@
             android:letterSpacing=".2"
             android:text="@string/get_started_text"
             android:textColor="@color/white" />
-         <!-- Butoane noi - Fashion si Sanatate -->
-<com.google.android.material.button.MaterialButton
-    android:id="@+id/fashion_button"
-         android:layout_below="@+id/get_started_button"
-    android:layout_centerHorizontal="true"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="16dp"
-    android:text="Fashion" />
 
-<com.google.android.material.button.MaterialButton
-    android:id="@+id/sanatate_button"
-         android:layout_below="@+id/fashion_button"
-    android:layout_centerHorizontal="true"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="8dp"
-    android:text="Sănătate & Farmacie" />
-<com.google.android.material.button.MaterialButton
-    android:id="@+id/telefoane_button"
-    android:layout_below="@+id/sanatate_button"
-    android:layout_centerHorizontal="true"
-    android:layout_width="wrap_content"
-    android:layout_height="wrap_content"
-    android:layout_marginTop="8dp"
-    android:text="Telefoane" />
-        <!-- ➖ Right Divider Line -->
         <View
             android:id="@+id/right_line"
             android:layout_width="0dp"
