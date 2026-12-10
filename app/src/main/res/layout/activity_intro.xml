@@ -109,6 +109,8 @@
          <!-- Butoane noi - Fashion si Sanatate -->
 <com.google.android.material.button.MaterialButton
     android:id="@+id/fashion_button"
+         android:layout_below="@+id/get_started_button"
+    android:layout_centerHorizontal="true"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:layout_marginTop="16dp"
@@ -116,6 +118,8 @@
 
 <com.google.android.material.button.MaterialButton
     android:id="@+id/sanatate_button"
+         android:layout_below="@+id/fashion_button"
+    android:layout_centerHorizontal="true"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:layout_marginTop="8dp"
