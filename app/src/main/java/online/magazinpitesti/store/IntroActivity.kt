@@ -175,4 +175,3 @@ binding.telefoaneButton.setOnClickListener {
         TwaLauncher(this).launch(url.toUri())
     }
 }
-
