@@ -141,10 +141,10 @@ class IntroActivity : AppCompatActivity() {
         }
         // Pagini noi - dupa randul 141, dupa inchiderea lui Get Started
 binding.fashionButton.setOnClickListener {
-    startMainWithUrl("https://magazinpitesti.online/#categorie/fashion")
+    startMainWithUrl("https://magazinpitesti.online/#/categorie/fashion")
 }
 binding.sanatateButton.setOnClickListener {
-    startMainWithUrl("https://magazinpitesti.online/#categorie/sanatate")
+    startMainWithUrl("https://magazinpitesti.online/#/categorie/sanatate")
 }
 binding.telefoaneButton.setOnClickListener {
     startMainWithUrl("https://magazinpitesti.online/#/categorie/telefoane")
@@ -170,6 +170,9 @@ binding.telefoaneButton.setOnClickListener {
         // Launch the TWA with the start_url from twa-manifest.json
         // .toUri() converts the String URL to a Uri object required by TwaLauncher
         TwaLauncher(this).launch(manifest.startUrl.toUri())
+    }
+        private fun startMainWithUrl(url: String) {
+        TwaLauncher(this).launch(url.toUri())
     }
 }
 private fun startMainWithUrl(url: String) {
