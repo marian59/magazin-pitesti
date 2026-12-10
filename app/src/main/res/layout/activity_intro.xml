@@ -106,6 +106,20 @@
             android:letterSpacing=".2"
             android:text="@string/get_started_text"
             android:textColor="@color/white" />
+         <!-- Butoane noi - Fashion si Sanatate -->
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/fashion_button"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    android:text="Fashion" />
+
+<com.google.android.material.button.MaterialButton
+    android:id="@+id/sanatate_button"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+    android:text="Sănătate & Farmacie" />
 
         <!-- ➖ Right Divider Line -->
         <View
