@@ -175,6 +175,4 @@ binding.telefoaneButton.setOnClickListener {
         TwaLauncher(this).launch(url.toUri())
     }
 }
-private fun startMainWithUrl(url: String) {
-    TwaLauncher(this).launch(url.toUri())
-}
+
