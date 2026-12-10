@@ -141,10 +141,13 @@ class IntroActivity : AppCompatActivity() {
         }
         // Pagini noi - dupa randul 141, dupa inchiderea lui Get Started
 binding.fashionButton.setOnClickListener {
-    startMainWithUrl("https://magazinpitesti.online/categorie/fashion")
+    startMainWithUrl("https://magazinpitesti.online/#categorie/fashion")
 }
 binding.sanatateButton.setOnClickListener {
-    startMainWithUrl("https://magazinpitesti.online/categorie/sanatate")
+    startMainWithUrl("https://magazinpitesti.online/#categorie/sanatate")
+}
+binding.telefoaneButton.setOnClickListener {
+    startMainWithUrl("https://magazinpitesti.online/#/categorie/telefoane")
 }
 
         // ─── Step 7: Initialize In-App Update Checker ───────────────────
